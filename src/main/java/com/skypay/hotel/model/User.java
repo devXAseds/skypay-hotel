@@ -13,10 +13,6 @@ public class User {
         return id;
     }
 
-    public int getBalance() {
-        return balance;
-    }
-
     public void debit(int amount) {
         if (amount > balance) {
             throw new IllegalArgumentException("Insufficient balance");
